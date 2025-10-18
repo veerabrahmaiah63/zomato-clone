@@ -1,0 +1,23 @@
+body {
+  background: #fff;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+}
+.card img.food-img {
+  object-fit: cover;
+  height: 160px;
+}
+.item-card .price {
+  font-weight: 700;
+}
+.navbar-brand {
+  font-weight: 700;
+}
+.badge-custom {
+  background: #fff;
+  color: #d9534f;
+}
+.receipt {
+  font-family: monospace;
+  white-space: pre-wrap;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zomato Clone - Track Order</title>
+    <!-- <link rel="stylesheet" href="css/bootstrap.min.css" /> -->
+    <!-- <link rel="stylesheet" href="css/styles.css" /> -->
+
+    <!-- Latest compiled and minified CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css"
+      integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">🍽️ Zomato Clone</a>
+      </div>
+    </nav>
+
+    <div class="container text-center mt-5">
+      <h2>🚴 Tracking Your Order</h2>
+      <p class="mt-3">Delivery boy is on the way...</p>
+
+      <div class="mt-5">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/2972/2972185.png"
+          alt="delivery"
+          width="150"
+        />
+        <h4 class="mt-3" id="status-text">Current Location: Restaurant</h4>
+      </div>
+    </div>
+
+    <script>
+      const statuses = [
+        "Restaurant",
+        "On the Way",
+        "Near Your Location",
+        "Delivered",
+      ];
+      let index = 0;
+
+      setInterval(() => {
+        if (index < statuses.length - 1) {
+          index++;
+          document.getElementById(
+            "status-text"
+          ).textContent = `Current Location: ${statuses[index]}`;
+        } else {
+          document.getElementById("status-text").textContent =
+            "✅ Order Delivered! Enjoy your meal!";
+        }
+      }, 4000);
+    </script>
+  </body>
+</html>
